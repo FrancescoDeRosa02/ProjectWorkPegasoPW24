@@ -1,0 +1,58 @@
+{
+  "ART01": {
+    "codice": "ART01",
+    "nome": "Lavazza Qualità Rossa (Macinato 2x250 g)",
+    "nome_breve": "Qualità Rossa",
+    "unita_logistica": "Cartone da 12 confezioni (6 kg)",
+    "canale_prevalente": "GDO (Grande Distribuzione Organizzata)",
+    "andamento_atteso": "Stazionario",
+    "descrizione_domanda": "Prodotto storico e maturo ad alta rotazione: la domanda rimane stabile nel corso dell'anno intorno a un livello medio costante, con oscillazioni casuali contenute e senza trend né stagionalità marcata.",
+    "lead_time_giorni": 10,
+    "costo_unitario_eur": 48.0,
+    "costo_ordine_eur": 120.0,
+    "tasso_mantenimento": 0.2,
+    "livello_servizio": 0.95
+  },
+  "ART02": {
+    "codice": "ART02",
+    "nome": "Lavazza Eco Caps A Modo Mio (Capsule 36 pz)",
+    "nome_breve": "Eco Caps A Modo Mio",
+    "unita_logistica": "Cartone da 8 confezioni",
+    "canale_prevalente": "GDO + E-commerce diretto",
+    "andamento_atteso": "Trend crescente",
+    "descrizione_domanda": "Linea di capsule compostabili in forte espansione, trainata dalla diffusione domestica dei sistemi a capsula e dall'attenzione alla sostenibilità. Presenta una crescita costante mese su mese con rumore moderato.",
+    "lead_time_giorni": 15,
+    "costo_unitario_eur": 72.0,
+    "costo_ordine_eur": 150.0,
+    "tasso_mantenimento": 0.22,
+    "livello_servizio": 0.95
+  },
+  "ART03": {
+    "codice": "ART03",
+    "nome": "Lavazza Cold Brew Ready-to-Drink",
+    "nome_breve": "Cold Brew RTD",
+    "unita_logistica": "Cartone da 24 lattine (200 ml)",
+    "canale_prevalente": "GDO + Bar / Convenience Store",
+    "andamento_atteso": "Stagionale (con lieve trend)",
+    "descrizione_domanda": "Bevanda fredda al caffè pronta al consumo: la domanda mostra una marcata stagionalità estiva (picchi tra giugno e agosto) e volumi molto più ridotti nei mesi invernali, accompagnati da una graduale crescita negli anni.",
+    "lead_time_giorni": 14,
+    "costo_unitario_eur": 38.0,
+    "costo_ordine_eur": 140.0,
+    "tasso_mantenimento": 0.24,
+    "livello_servizio": 0.95
+  },
+  "ART04": {
+    "codice": "ART04",
+    "nome": "Lavazza ¡Tierra! Bio-Organic Selezione Bar (Grani 1 kg)",
+    "nome_breve": "¡Tierra! Bio Grani",
+    "unita_logistica": "Cartone da 6 sacchi da 1 kg",
+    "canale_prevalente": "Ho.Re.Ca. (Bar, Hotel, Ristoranti)",
+    "andamento_atteso": "Irregolare / Alta variabilità",
+    "descrizione_domanda": "Miscela biologica certificata destinata soprattutto al canale Ho.Re.Ca. e a forniture dedicate: la domanda risente di ordini discontinui, eventi e campagne promozionali, mostrando un'elevata variabilità casuale.",
+    "lead_time_giorni": 21,
+    "costo_unitario_eur": 85.0,
+    "costo_ordine_eur": 180.0,
+    "tasso_mantenimento": 0.2,
+    "livello_servizio": 0.95
+  }
+}

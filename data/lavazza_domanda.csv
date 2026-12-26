@@ -1,0 +1,145 @@
+data,periodo,anno,mese,codice_articolo,nome_articolo,domanda
+2023-01-01,1,2023,1,ART01,Lavazza Qualità Rossa (Macinato 2x250 g),1209
+2023-02-01,2,2023,2,ART01,Lavazza Qualità Rossa (Macinato 2x250 g),1176
+2023-03-01,3,2023,3,ART01,Lavazza Qualità Rossa (Macinato 2x250 g),1208
+2023-04-01,4,2023,4,ART01,Lavazza Qualità Rossa (Macinato 2x250 g),1231
+2023-05-01,5,2023,5,ART01,Lavazza Qualità Rossa (Macinato 2x250 g),1162
+2023-06-01,6,2023,6,ART01,Lavazza Qualità Rossa (Macinato 2x250 g),1143
+2023-07-01,7,2023,7,ART01,Lavazza Qualità Rossa (Macinato 2x250 g),1172
+2023-08-01,8,2023,8,ART01,Lavazza Qualità Rossa (Macinato 2x250 g),1176
+2023-09-01,9,2023,9,ART01,Lavazza Qualità Rossa (Macinato 2x250 g),1186
+2023-10-01,10,2023,10,ART01,Lavazza Qualità Rossa (Macinato 2x250 g),1169
+2023-11-01,11,2023,11,ART01,Lavazza Qualità Rossa (Macinato 2x250 g),1207
+2023-12-01,12,2023,12,ART01,Lavazza Qualità Rossa (Macinato 2x250 g),1226
+2024-01-01,13,2024,1,ART01,Lavazza Qualità Rossa (Macinato 2x250 g),1216
+2024-02-01,14,2024,2,ART01,Lavazza Qualità Rossa (Macinato 2x250 g),1240
+2024-03-01,15,2024,3,ART01,Lavazza Qualità Rossa (Macinato 2x250 g),1235
+2024-04-01,16,2024,4,ART01,Lavazza Qualità Rossa (Macinato 2x250 g),1195
+2024-05-01,17,2024,5,ART01,Lavazza Qualità Rossa (Macinato 2x250 g),1208
+2024-06-01,18,2024,6,ART01,Lavazza Qualità Rossa (Macinato 2x250 g),1177
+2024-07-01,19,2024,7,ART01,Lavazza Qualità Rossa (Macinato 2x250 g),1212
+2024-08-01,20,2024,8,ART01,Lavazza Qualità Rossa (Macinato 2x250 g),1205
+2024-09-01,21,2024,9,ART01,Lavazza Qualità Rossa (Macinato 2x250 g),1198
+2024-10-01,22,2024,10,ART01,Lavazza Qualità Rossa (Macinato 2x250 g),1180
+2024-11-01,23,2024,11,ART01,Lavazza Qualità Rossa (Macinato 2x250 g),1223
+2024-12-01,24,2024,12,ART01,Lavazza Qualità Rossa (Macinato 2x250 g),1208
+2025-01-01,25,2025,1,ART01,Lavazza Qualità Rossa (Macinato 2x250 g),1193
+2025-02-01,26,2025,2,ART01,Lavazza Qualità Rossa (Macinato 2x250 g),1186
+2025-03-01,27,2025,3,ART01,Lavazza Qualità Rossa (Macinato 2x250 g),1207
+2025-04-01,28,2025,4,ART01,Lavazza Qualità Rossa (Macinato 2x250 g),1214
+2025-05-01,29,2025,5,ART01,Lavazza Qualità Rossa (Macinato 2x250 g),1219
+2025-06-01,30,2025,6,ART01,Lavazza Qualità Rossa (Macinato 2x250 g),1223
+2025-07-01,31,2025,7,ART01,Lavazza Qualità Rossa (Macinato 2x250 g),1272
+2025-08-01,32,2025,8,ART01,Lavazza Qualità Rossa (Macinato 2x250 g),1228
+2025-09-01,33,2025,9,ART01,Lavazza Qualità Rossa (Macinato 2x250 g),1201
+2025-10-01,34,2025,10,ART01,Lavazza Qualità Rossa (Macinato 2x250 g),1178
+2025-11-01,35,2025,11,ART01,Lavazza Qualità Rossa (Macinato 2x250 g),1205
+2025-12-01,36,2025,12,ART01,Lavazza Qualità Rossa (Macinato 2x250 g),1234
+2023-01-01,1,2023,1,ART02,Lavazza Eco Caps A Modo Mio (Capsule 36 pz),516
+2023-02-01,2,2023,2,ART02,Lavazza Eco Caps A Modo Mio (Capsule 36 pz),513
+2023-03-01,3,2023,3,ART02,Lavazza Eco Caps A Modo Mio (Capsule 36 pz),532
+2023-04-01,4,2023,4,ART02,Lavazza Eco Caps A Modo Mio (Capsule 36 pz),596
+2023-05-01,5,2023,5,ART02,Lavazza Eco Caps A Modo Mio (Capsule 36 pz),617
+2023-06-01,6,2023,6,ART02,Lavazza Eco Caps A Modo Mio (Capsule 36 pz),630
+2023-07-01,7,2023,7,ART02,Lavazza Eco Caps A Modo Mio (Capsule 36 pz),613
+2023-08-01,8,2023,8,ART02,Lavazza Eco Caps A Modo Mio (Capsule 36 pz),659
+2023-09-01,9,2023,9,ART02,Lavazza Eco Caps A Modo Mio (Capsule 36 pz),675
+2023-10-01,10,2023,10,ART02,Lavazza Eco Caps A Modo Mio (Capsule 36 pz),697
+2023-11-01,11,2023,11,ART02,Lavazza Eco Caps A Modo Mio (Capsule 36 pz),735
+2023-12-01,12,2023,12,ART02,Lavazza Eco Caps A Modo Mio (Capsule 36 pz),735
+2024-01-01,13,2024,1,ART02,Lavazza Eco Caps A Modo Mio (Capsule 36 pz),767
+2024-02-01,14,2024,2,ART02,Lavazza Eco Caps A Modo Mio (Capsule 36 pz),768
+2024-03-01,15,2024,3,ART02,Lavazza Eco Caps A Modo Mio (Capsule 36 pz),794
+2024-04-01,16,2024,4,ART02,Lavazza Eco Caps A Modo Mio (Capsule 36 pz),823
+2024-05-01,17,2024,5,ART02,Lavazza Eco Caps A Modo Mio (Capsule 36 pz),779
+2024-06-01,18,2024,6,ART02,Lavazza Eco Caps A Modo Mio (Capsule 36 pz),832
+2024-07-01,19,2024,7,ART02,Lavazza Eco Caps A Modo Mio (Capsule 36 pz),847
+2024-08-01,20,2024,8,ART02,Lavazza Eco Caps A Modo Mio (Capsule 36 pz),861
+2024-09-01,21,2024,9,ART02,Lavazza Eco Caps A Modo Mio (Capsule 36 pz),891
+2024-10-01,22,2024,10,ART02,Lavazza Eco Caps A Modo Mio (Capsule 36 pz),963
+2024-11-01,23,2024,11,ART02,Lavazza Eco Caps A Modo Mio (Capsule 36 pz),911
+2024-12-01,24,2024,12,ART02,Lavazza Eco Caps A Modo Mio (Capsule 36 pz),985
+2025-01-01,25,2025,1,ART02,Lavazza Eco Caps A Modo Mio (Capsule 36 pz),925
+2025-02-01,26,2025,2,ART02,Lavazza Eco Caps A Modo Mio (Capsule 36 pz),984
+2025-03-01,27,2025,3,ART02,Lavazza Eco Caps A Modo Mio (Capsule 36 pz),1018
+2025-04-01,28,2025,4,ART02,Lavazza Eco Caps A Modo Mio (Capsule 36 pz),1050
+2025-05-01,29,2025,5,ART02,Lavazza Eco Caps A Modo Mio (Capsule 36 pz),1072
+2025-06-01,30,2025,6,ART02,Lavazza Eco Caps A Modo Mio (Capsule 36 pz),1094
+2025-07-01,31,2025,7,ART02,Lavazza Eco Caps A Modo Mio (Capsule 36 pz),1079
+2025-08-01,32,2025,8,ART02,Lavazza Eco Caps A Modo Mio (Capsule 36 pz),1094
+2025-09-01,33,2025,9,ART02,Lavazza Eco Caps A Modo Mio (Capsule 36 pz),1153
+2025-10-01,34,2025,10,ART02,Lavazza Eco Caps A Modo Mio (Capsule 36 pz),1140
+2025-11-01,35,2025,11,ART02,Lavazza Eco Caps A Modo Mio (Capsule 36 pz),1127
+2025-12-01,36,2025,12,ART02,Lavazza Eco Caps A Modo Mio (Capsule 36 pz),1150
+2023-01-01,1,2023,1,ART03,Lavazza Cold Brew Ready-to-Drink,248
+2023-02-01,2,2023,2,ART03,Lavazza Cold Brew Ready-to-Drink,276
+2023-03-01,3,2023,3,ART03,Lavazza Cold Brew Ready-to-Drink,406
+2023-04-01,4,2023,4,ART03,Lavazza Cold Brew Ready-to-Drink,578
+2023-05-01,5,2023,5,ART03,Lavazza Cold Brew Ready-to-Drink,758
+2023-06-01,6,2023,6,ART03,Lavazza Cold Brew Ready-to-Drink,1014
+2023-07-01,7,2023,7,ART03,Lavazza Cold Brew Ready-to-Drink,1178
+2023-08-01,8,2023,8,ART03,Lavazza Cold Brew Ready-to-Drink,1083
+2023-09-01,9,2023,9,ART03,Lavazza Cold Brew Ready-to-Drink,746
+2023-10-01,10,2023,10,ART03,Lavazza Cold Brew Ready-to-Drink,450
+2023-11-01,11,2023,11,ART03,Lavazza Cold Brew Ready-to-Drink,310
+2023-12-01,12,2023,12,ART03,Lavazza Cold Brew Ready-to-Drink,287
+2024-01-01,13,2024,1,ART03,Lavazza Cold Brew Ready-to-Drink,268
+2024-02-01,14,2024,2,ART03,Lavazza Cold Brew Ready-to-Drink,302
+2024-03-01,15,2024,3,ART03,Lavazza Cold Brew Ready-to-Drink,432
+2024-04-01,16,2024,4,ART03,Lavazza Cold Brew Ready-to-Drink,613
+2024-05-01,17,2024,5,ART03,Lavazza Cold Brew Ready-to-Drink,856
+2024-06-01,18,2024,6,ART03,Lavazza Cold Brew Ready-to-Drink,1117
+2024-07-01,19,2024,7,ART03,Lavazza Cold Brew Ready-to-Drink,1284
+2024-08-01,20,2024,8,ART03,Lavazza Cold Brew Ready-to-Drink,1188
+2024-09-01,21,2024,9,ART03,Lavazza Cold Brew Ready-to-Drink,782
+2024-10-01,22,2024,10,ART03,Lavazza Cold Brew Ready-to-Drink,501
+2024-11-01,23,2024,11,ART03,Lavazza Cold Brew Ready-to-Drink,319
+2024-12-01,24,2024,12,ART03,Lavazza Cold Brew Ready-to-Drink,298
+2025-01-01,25,2025,1,ART03,Lavazza Cold Brew Ready-to-Drink,289
+2025-02-01,26,2025,2,ART03,Lavazza Cold Brew Ready-to-Drink,308
+2025-03-01,27,2025,3,ART03,Lavazza Cold Brew Ready-to-Drink,485
+2025-04-01,28,2025,4,ART03,Lavazza Cold Brew Ready-to-Drink,640
+2025-05-01,29,2025,5,ART03,Lavazza Cold Brew Ready-to-Drink,896
+2025-06-01,30,2025,6,ART03,Lavazza Cold Brew Ready-to-Drink,1249
+2025-07-01,31,2025,7,ART03,Lavazza Cold Brew Ready-to-Drink,1333
+2025-08-01,32,2025,8,ART03,Lavazza Cold Brew Ready-to-Drink,1327
+2025-09-01,33,2025,9,ART03,Lavazza Cold Brew Ready-to-Drink,828
+2025-10-01,34,2025,10,ART03,Lavazza Cold Brew Ready-to-Drink,538
+2025-11-01,35,2025,11,ART03,Lavazza Cold Brew Ready-to-Drink,355
+2025-12-01,36,2025,12,ART03,Lavazza Cold Brew Ready-to-Drink,337
+2023-01-01,1,2023,1,ART04,Lavazza ¡Tierra! Bio-Organic Selezione Bar (Grani 1 kg),482
+2023-02-01,2,2023,2,ART04,Lavazza ¡Tierra! Bio-Organic Selezione Bar (Grani 1 kg),261
+2023-03-01,3,2023,3,ART04,Lavazza ¡Tierra! Bio-Organic Selezione Bar (Grani 1 kg),447
+2023-04-01,4,2023,4,ART04,Lavazza ¡Tierra! Bio-Organic Selezione Bar (Grani 1 kg),430
+2023-05-01,5,2023,5,ART04,Lavazza ¡Tierra! Bio-Organic Selezione Bar (Grani 1 kg),494
+2023-06-01,6,2023,6,ART04,Lavazza ¡Tierra! Bio-Organic Selezione Bar (Grani 1 kg),286
+2023-07-01,7,2023,7,ART04,Lavazza ¡Tierra! Bio-Organic Selezione Bar (Grani 1 kg),416
+2023-08-01,8,2023,8,ART04,Lavazza ¡Tierra! Bio-Organic Selezione Bar (Grani 1 kg),364
+2023-09-01,9,2023,9,ART04,Lavazza ¡Tierra! Bio-Organic Selezione Bar (Grani 1 kg),430
+2023-10-01,10,2023,10,ART04,Lavazza ¡Tierra! Bio-Organic Selezione Bar (Grani 1 kg),412
+2023-11-01,11,2023,11,ART04,Lavazza ¡Tierra! Bio-Organic Selezione Bar (Grani 1 kg),548
+2023-12-01,12,2023,12,ART04,Lavazza ¡Tierra! Bio-Organic Selezione Bar (Grani 1 kg),539
+2024-01-01,13,2024,1,ART04,Lavazza ¡Tierra! Bio-Organic Selezione Bar (Grani 1 kg),322
+2024-02-01,14,2024,2,ART04,Lavazza ¡Tierra! Bio-Organic Selezione Bar (Grani 1 kg),425
+2024-03-01,15,2024,3,ART04,Lavazza ¡Tierra! Bio-Organic Selezione Bar (Grani 1 kg),429
+2024-04-01,16,2024,4,ART04,Lavazza ¡Tierra! Bio-Organic Selezione Bar (Grani 1 kg),527
+2024-05-01,17,2024,5,ART04,Lavazza ¡Tierra! Bio-Organic Selezione Bar (Grani 1 kg),482
+2024-06-01,18,2024,6,ART04,Lavazza ¡Tierra! Bio-Organic Selezione Bar (Grani 1 kg),341
+2024-07-01,19,2024,7,ART04,Lavazza ¡Tierra! Bio-Organic Selezione Bar (Grani 1 kg),536
+2024-08-01,20,2024,8,ART04,Lavazza ¡Tierra! Bio-Organic Selezione Bar (Grani 1 kg),308
+2024-09-01,21,2024,9,ART04,Lavazza ¡Tierra! Bio-Organic Selezione Bar (Grani 1 kg),355
+2024-10-01,22,2024,10,ART04,Lavazza ¡Tierra! Bio-Organic Selezione Bar (Grani 1 kg),330
+2024-11-01,23,2024,11,ART04,Lavazza ¡Tierra! Bio-Organic Selezione Bar (Grani 1 kg),611
+2024-12-01,24,2024,12,ART04,Lavazza ¡Tierra! Bio-Organic Selezione Bar (Grani 1 kg),387
+2025-01-01,25,2025,1,ART04,Lavazza ¡Tierra! Bio-Organic Selezione Bar (Grani 1 kg),560
+2025-02-01,26,2025,2,ART04,Lavazza ¡Tierra! Bio-Organic Selezione Bar (Grani 1 kg),486
+2025-03-01,27,2025,3,ART04,Lavazza ¡Tierra! Bio-Organic Selezione Bar (Grani 1 kg),379
+2025-04-01,28,2025,4,ART04,Lavazza ¡Tierra! Bio-Organic Selezione Bar (Grani 1 kg),418
+2025-05-01,29,2025,5,ART04,Lavazza ¡Tierra! Bio-Organic Selezione Bar (Grani 1 kg),532
+2025-06-01,30,2025,6,ART04,Lavazza ¡Tierra! Bio-Organic Selezione Bar (Grani 1 kg),732
+2025-07-01,31,2025,7,ART04,Lavazza ¡Tierra! Bio-Organic Selezione Bar (Grani 1 kg),677
+2025-08-01,32,2025,8,ART04,Lavazza ¡Tierra! Bio-Organic Selezione Bar (Grani 1 kg),756
+2025-09-01,33,2025,9,ART04,Lavazza ¡Tierra! Bio-Organic Selezione Bar (Grani 1 kg),541
+2025-10-01,34,2025,10,ART04,Lavazza ¡Tierra! Bio-Organic Selezione Bar (Grani 1 kg),420
+2025-11-01,35,2025,11,ART04,Lavazza ¡Tierra! Bio-Organic Selezione Bar (Grani 1 kg),232
+2025-12-01,36,2025,12,ART04,Lavazza ¡Tierra! Bio-Organic Selezione Bar (Grani 1 kg),528

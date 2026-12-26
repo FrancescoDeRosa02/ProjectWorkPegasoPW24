@@ -1,0 +1,462 @@
+{
+  "ART01": {
+    "info": {
+      "codice": "ART01",
+      "nome": "Lavazza Qualità Rossa (Macinato 2x250 g)",
+      "nome_breve": "Qualità Rossa",
+      "unita_logistica": "Cartone da 12 confezioni (6 kg)",
+      "canale_prevalente": "GDO (Grande Distribuzione Organizzata)",
+      "andamento_atteso": "Stazionario",
+      "descrizione_domanda": "Prodotto storico e maturo ad alta rotazione: la domanda rimane stabile nel corso dell'anno intorno a un livello medio costante, con oscillazioni casuali contenute e senza trend né stagionalità marcata.",
+      "lead_time_giorni": 10,
+      "costo_unitario_eur": 48.0,
+      "costo_ordine_eur": 120.0,
+      "tasso_mantenimento": 0.2,
+      "livello_servizio": 0.95
+    },
+    "statistiche_storiche": {
+      "media": 1203.4,
+      "dev_std": 25.7,
+      "cv_pct": 2.1,
+      "min": 1143,
+      "max": 1272
+    },
+    "miglior_metodo": "RL",
+    "miglior_metodo_nome": "Regressione Lineare (Trend)",
+    "parametri_migliore": "y = 1186.8 + (+0.90) · t",
+    "tabella_errori": [
+      {
+        "Codice": "RL",
+        "Metodo Previsionale": "Regressione Lineare (Trend)",
+        "MAE": 17.85,
+        "MSE": 556.55,
+        "RMSE": 23.59,
+        "MAPE (%)": 1.47,
+        "Bias (ME)": -2.6,
+        "Parametri": "y = 1186.8 + (+0.90) · t"
+      },
+      {
+        "Codice": "SES",
+        "Metodo Previsionale": "Attenuazione Esponenziale (SES)",
+        "MAE": 20.41,
+        "MSE": 670.01,
+        "RMSE": 25.88,
+        "MAPE (%)": 1.67,
+        "Bias (ME)": 2.81,
+        "Parametri": "Costante di smorzamento α = 0.30"
+      },
+      {
+        "Codice": "WMA",
+        "Metodo Previsionale": "Media Mobile Ponderata (WMA)",
+        "MAE": 23.82,
+        "MSE": 781.12,
+        "RMSE": 27.95,
+        "MAPE (%)": 1.96,
+        "Bias (ME)": 1.38,
+        "Parametri": "Pesi (dal più vecchio al più recente) = [0.20, 0.30, 0.50]"
+      },
+      {
+        "Codice": "SMA",
+        "Metodo Previsionale": "Media Mobile Semplice (SMA)",
+        "MAE": 24.17,
+        "MSE": 886.94,
+        "RMSE": 29.78,
+        "MAPE (%)": 1.99,
+        "Bias (ME)": 1.11,
+        "Parametri": "Finestra k = 3 mesi"
+      },
+      {
+        "Codice": "MMS",
+        "Metodo Previsionale": "Metodo Moltiplicativo Stagionale (MMS)",
+        "MAE": 26.86,
+        "MSE": 1004.37,
+        "RMSE": 31.69,
+        "MAPE (%)": 2.21,
+        "Bias (ME)": -2.58,
+        "Parametri": "Trend (+0.90/mese), indici stagionali in [0.97, 1.01]"
+      }
+    ],
+    "scorte_base": {
+      "domanda_annua": 14698.8,
+      "eoq": 606.2,
+      "ordini_annui": 24.2,
+      "ciclica": 303.1,
+      "sicurezza": 23.3,
+      "anticipata_media": 0.0,
+      "anticipata_picco": 0.0,
+      "pipeline": 408.3,
+      "totale": 734.7,
+      "rop": 431.6,
+      "giorni_copertura": 18.0,
+      "costo_mantenimento_eur": 7053.0,
+      "valore_scorta_eur": 35263.0
+    },
+    "scenario_whatif": {
+      "config": {
+        "descrizione": "Lead time raddoppiato (20 gg) e variabilità +50%",
+        "var": 1.5,
+        "trend": 0.0,
+        "stag": 1.0,
+        "lt": 20
+      },
+      "miglior_metodo": "RL",
+      "rmse": 32.9,
+      "mape": 2.2,
+      "domanda_annua": 14715.7,
+      "ciclica": 303.3,
+      "sicurezza": 45.2,
+      "anticipata_media": 0.0,
+      "anticipata_picco": 0.0,
+      "pipeline": 817.5,
+      "totale": 1166.0,
+      "rop": 862.8,
+      "giorni_copertura": 28.5,
+      "costo_mantenimento_eur": 11194.0
+    }
+  },
+  "ART02": {
+    "info": {
+      "codice": "ART02",
+      "nome": "Lavazza Eco Caps A Modo Mio (Capsule 36 pz)",
+      "nome_breve": "Eco Caps A Modo Mio",
+      "unita_logistica": "Cartone da 8 confezioni",
+      "canale_prevalente": "GDO + E-commerce diretto",
+      "andamento_atteso": "Trend crescente",
+      "descrizione_domanda": "Linea di capsule compostabili in forte espansione, trainata dalla diffusione domestica dei sistemi a capsula e dall'attenzione alla sostenibilità. Presenta una crescita costante mese su mese con rumore moderato.",
+      "lead_time_giorni": 15,
+      "costo_unitario_eur": 72.0,
+      "costo_ordine_eur": 150.0,
+      "tasso_mantenimento": 0.22,
+      "livello_servizio": 0.95
+    },
+    "statistiche_storiche": {
+      "media": 850.7,
+      "dev_std": 198.7,
+      "cv_pct": 23.4,
+      "min": 513,
+      "max": 1153
+    },
+    "miglior_metodo": "RL",
+    "miglior_metodo_nome": "Regressione Lineare (Trend)",
+    "parametri_migliore": "y = 504.1 + (+18.73) · t",
+    "tabella_errori": [
+      {
+        "Codice": "RL",
+        "Metodo Previsionale": "Regressione Lineare (Trend)",
+        "MAE": 22.07,
+        "MSE": 690.29,
+        "RMSE": 26.27,
+        "MAPE (%)": 2.08,
+        "Bias (ME)": -9.41,
+        "Parametri": "y = 504.1 + (+18.73) · t"
+      },
+      {
+        "Codice": "MMS",
+        "Metodo Previsionale": "Metodo Moltiplicativo Stagionale (MMS)",
+        "MAE": 28.7,
+        "MSE": 1146.15,
+        "RMSE": 33.85,
+        "MAPE (%)": 2.69,
+        "Bias (ME)": -9.78,
+        "Parametri": "Trend (+18.73/mese), indici stagionali in [0.98, 1.02]"
+      },
+      {
+        "Codice": "WMA",
+        "Metodo Previsionale": "Media Mobile Ponderata (WMA)",
+        "MAE": 32.55,
+        "MSE": 1479.09,
+        "RMSE": 38.46,
+        "MAPE (%)": 3.08,
+        "Bias (ME)": 25.7,
+        "Parametri": "Pesi (dal più vecchio al più recente) = [0.20, 0.30, 0.50]"
+      },
+      {
+        "Codice": "SMA",
+        "Metodo Previsionale": "Media Mobile Semplice (SMA)",
+        "MAE": 35.67,
+        "MSE": 1806.04,
+        "RMSE": 42.5,
+        "MAPE (%)": 3.36,
+        "Bias (ME)": 30.67,
+        "Parametri": "Finestra k = 3 mesi"
+      },
+      {
+        "Codice": "SES",
+        "Metodo Previsionale": "Attenuazione Esponenziale (SES)",
+        "MAE": 57.03,
+        "MSE": 3941.39,
+        "RMSE": 62.78,
+        "MAPE (%)": 5.3,
+        "Bias (ME)": 57.03,
+        "Parametri": "Costante di smorzamento α = 0.30"
+      }
+    ],
+    "scorte_base": {
+      "domanda_annua": 15603.2,
+      "eoq": 543.6,
+      "ordini_annui": 28.7,
+      "ciclica": 271.8,
+      "sicurezza": 29.8,
+      "anticipata_media": 0.0,
+      "anticipata_picco": 0.0,
+      "pipeline": 650.1,
+      "totale": 951.7,
+      "rop": 679.9,
+      "giorni_copertura": 22.0,
+      "costo_mantenimento_eur": 15076.0,
+      "valore_scorta_eur": 68525.0
+    },
+    "scenario_whatif": {
+      "config": {
+        "descrizione": "Accelerazione trend (+25%) e lead time 25 gg",
+        "var": 1.0,
+        "trend": 25.0,
+        "stag": 1.0,
+        "lt": 25
+      },
+      "miglior_metodo": "RL",
+      "rmse": 27.1,
+      "mape": 1.8,
+      "domanda_annua": 20708.4,
+      "ciclica": 313.1,
+      "sicurezza": 40.3,
+      "anticipata_media": 0.0,
+      "anticipata_picco": 0.0,
+      "pipeline": 1438.1,
+      "totale": 1791.5,
+      "rop": 1478.4,
+      "giorni_copertura": 31.1,
+      "costo_mantenimento_eur": 28377.0
+    }
+  },
+  "ART03": {
+    "info": {
+      "codice": "ART03",
+      "nome": "Lavazza Cold Brew Ready-to-Drink",
+      "nome_breve": "Cold Brew RTD",
+      "unita_logistica": "Cartone da 24 lattine (200 ml)",
+      "canale_prevalente": "GDO + Bar / Convenience Store",
+      "andamento_atteso": "Stagionale (con lieve trend)",
+      "descrizione_domanda": "Bevanda fredda al caffè pronta al consumo: la domanda mostra una marcata stagionalità estiva (picchi tra giugno e agosto) e volumi molto più ridotti nei mesi invernali, accompagnati da una graduale crescita negli anni.",
+      "lead_time_giorni": 14,
+      "costo_unitario_eur": 38.0,
+      "costo_ordine_eur": 140.0,
+      "tasso_mantenimento": 0.24,
+      "livello_servizio": 0.95
+    },
+    "statistiche_storiche": {
+      "media": 663.3,
+      "dev_std": 364.7,
+      "cv_pct": 55.0,
+      "min": 248,
+      "max": 1333
+    },
+    "miglior_metodo": "MMS",
+    "miglior_metodo_nome": "Metodo Moltiplicativo Stagionale (MMS)",
+    "parametri_migliore": "Trend (+5.10/mese), indici stagionali in [0.42, 1.90]",
+    "tabella_errori": [
+      {
+        "Codice": "MMS",
+        "Metodo Previsionale": "Metodo Moltiplicativo Stagionale (MMS)",
+        "MAE": 29.89,
+        "MSE": 1796.46,
+        "RMSE": 42.38,
+        "MAPE (%)": 4.43,
+        "Bias (ME)": -28.32,
+        "Parametri": "Trend (+5.10/mese), indici stagionali in [0.42, 1.90]"
+      },
+      {
+        "Codice": "WMA",
+        "Metodo Previsionale": "Media Mobile Ponderata (WMA)",
+        "MAE": 284.88,
+        "MSE": 112008.21,
+        "RMSE": 334.68,
+        "MAPE (%)": 45.19,
+        "Bias (ME)": 5.37,
+        "Parametri": "Pesi (dal più vecchio al più recente) = [0.20, 0.30, 0.50]"
+      },
+      {
+        "Codice": "SES",
+        "Metodo Previsionale": "Attenuazione Esponenziale (SES)",
+        "MAE": 348.61,
+        "MSE": 147180.0,
+        "RMSE": 383.64,
+        "MAPE (%)": 59.73,
+        "Bias (ME)": 13.72,
+        "Parametri": "Costante di smorzamento α = 0.30"
+      },
+      {
+        "Codice": "SMA",
+        "Metodo Previsionale": "Media Mobile Semplice (SMA)",
+        "MAE": 333.39,
+        "MSE": 148676.48,
+        "RMSE": 385.59,
+        "MAPE (%)": 53.78,
+        "Bias (ME)": 6.28,
+        "Parametri": "Finestra k = 3 mesi"
+      },
+      {
+        "Codice": "RL",
+        "Metodo Previsionale": "Regressione Lineare (Trend)",
+        "MAE": 344.8,
+        "MSE": 149106.85,
+        "RMSE": 386.14,
+        "MAPE (%)": 65.39,
+        "Bias (ME)": -27.55,
+        "Parametri": "y = 568.9 + (+5.10) · t"
+      }
+    ],
+    "scorte_base": {
+      "domanda_annua": 9438.7,
+      "eoq": 538.3,
+      "ordini_annui": 17.5,
+      "ciclica": 269.2,
+      "sicurezza": 37.0,
+      "anticipata_media": 1196.5,
+      "anticipata_picco": 2213.1,
+      "pipeline": 367.1,
+      "totale": 1869.7,
+      "rop": 404.1,
+      "giorni_copertura": 71.3,
+      "costo_mantenimento_eur": 17052.0,
+      "valore_scorta_eur": 71050.0
+    },
+    "scenario_whatif": {
+      "config": {
+        "descrizione": "Picco stagionale amplificato (1,4x) e lead time 21 gg",
+        "var": 1.0,
+        "trend": 0.0,
+        "stag": 1.4,
+        "lt": 21
+      },
+      "miglior_metodo": "MMS",
+      "rmse": 53.4,
+      "mape": 6.7,
+      "domanda_annua": 9521.9,
+      "ciclica": 270.3,
+      "sicurezza": 52.7,
+      "anticipata_media": 1689.5,
+      "anticipata_picco": 3124.8,
+      "pipeline": 555.4,
+      "totale": 2568.0,
+      "rop": 608.1,
+      "giorni_copertura": 97.1,
+      "costo_mantenimento_eur": 23420.0
+    }
+  },
+  "ART04": {
+    "info": {
+      "codice": "ART04",
+      "nome": "Lavazza ¡Tierra! Bio-Organic Selezione Bar (Grani 1 kg)",
+      "nome_breve": "¡Tierra! Bio Grani",
+      "unita_logistica": "Cartone da 6 sacchi da 1 kg",
+      "canale_prevalente": "Ho.Re.Ca. (Bar, Hotel, Ristoranti)",
+      "andamento_atteso": "Irregolare / Alta variabilità",
+      "descrizione_domanda": "Miscela biologica certificata destinata soprattutto al canale Ho.Re.Ca. e a forniture dedicate: la domanda risente di ordini discontinui, eventi e campagne promozionali, mostrando un'elevata variabilità casuale.",
+      "lead_time_giorni": 21,
+      "costo_unitario_eur": 85.0,
+      "costo_ordine_eur": 180.0,
+      "tasso_mantenimento": 0.2,
+      "livello_servizio": 0.95
+    },
+    "statistiche_storiche": {
+      "media": 456.2,
+      "dev_std": 122.3,
+      "cv_pct": 26.8,
+      "min": 232,
+      "max": 756
+    },
+    "miglior_metodo": "SES",
+    "miglior_metodo_nome": "Attenuazione Esponenziale (SES)",
+    "parametri_migliore": "Costante di smorzamento α = 0.30",
+    "tabella_errori": [
+      {
+        "Codice": "SES",
+        "Metodo Previsionale": "Attenuazione Esponenziale (SES)",
+        "MAE": 134.1,
+        "MSE": 25440.27,
+        "RMSE": 159.5,
+        "MAPE (%)": 30.71,
+        "Bias (ME)": 13.41,
+        "Parametri": "Costante di smorzamento α = 0.30"
+      },
+      {
+        "Codice": "WMA",
+        "Metodo Previsionale": "Media Mobile Ponderata (WMA)",
+        "MAE": 141.08,
+        "MSE": 26655.76,
+        "RMSE": 163.27,
+        "MAPE (%)": 32.27,
+        "Bias (ME)": -2.54,
+        "Parametri": "Pesi (dal più vecchio al più recente) = [0.20, 0.30, 0.50]"
+      },
+      {
+        "Codice": "RL",
+        "Metodo Previsionale": "Regressione Lineare (Trend)",
+        "MAE": 132.85,
+        "MSE": 27260.88,
+        "RMSE": 165.11,
+        "MAPE (%)": 26.44,
+        "Bias (ME)": 78.44,
+        "Parametri": "y = 385.4 + (+3.83) · t"
+      },
+      {
+        "Codice": "SMA",
+        "Metodo Previsionale": "Media Mobile Semplice (SMA)",
+        "MAE": 151.19,
+        "MSE": 30815.1,
+        "RMSE": 175.54,
+        "MAPE (%)": 34.97,
+        "Bias (ME)": -6.81,
+        "Parametri": "Finestra k = 3 mesi"
+      },
+      {
+        "Codice": "MMS",
+        "Metodo Previsionale": "Metodo Moltiplicativo Stagionale (MMS)",
+        "MAE": 167.72,
+        "MSE": 47236.76,
+        "RMSE": 217.34,
+        "MAPE (%)": 35.94,
+        "Bias (ME)": 78.3,
+        "Parametri": "Trend (+3.83/mese), indici stagionali in [0.83, 1.17]"
+      }
+    ],
+    "scorte_base": {
+      "domanda_annua": 5727.5,
+      "eoq": 348.3,
+      "ordini_annui": 16.4,
+      "ciclica": 174.1,
+      "sicurezza": 228.5,
+      "anticipata_media": 0.0,
+      "anticipata_picco": 0.0,
+      "pipeline": 334.1,
+      "totale": 736.7,
+      "rop": 562.6,
+      "giorni_copertura": 46.3,
+      "costo_mantenimento_eur": 12524.0,
+      "valore_scorta_eur": 62619.0
+    },
+    "scenario_whatif": {
+      "config": {
+        "descrizione": "Riduzione variabilità (0,6x) e lead time ridotto a 12 gg",
+        "var": 0.6,
+        "trend": 0.0,
+        "stag": 1.0,
+        "lt": 12
+      },
+      "miglior_metodo": "SES",
+      "rmse": 103.5,
+      "mape": 18.1,
+      "domanda_annua": 5876.6,
+      "ciclica": 176.4,
+      "sicurezza": 111.6,
+      "anticipata_media": 0.0,
+      "anticipata_picco": 0.0,
+      "pipeline": 195.9,
+      "totale": 483.9,
+      "rop": 307.5,
+      "giorni_copertura": 29.6,
+      "costo_mantenimento_eur": 8226.0
+    }
+  }
+}
